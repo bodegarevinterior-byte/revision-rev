@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revision de Prestamo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Revision de Prestamo</h1>
+        <p id="order-info">Cargando orden...</p>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="add-item-btn" type="button">Agregar item faltante</button>
+        <button id="refresh-btn" type="button">Refrescar</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="status-box">
+        <div id="status-message">Preparando datos...</div>
+      </section>
+
+      <section class="step-box">
+        <h2 id="step-title">Paso 1: Revision inicial</h2>
+        <p id="step-description">
+          Marca cada item como revisado. Si un item esta en sistema pero no va fisico, podras marcarlo como “No va”.
+        </p>
+        <p id="add-item-help" class="help-text">
+          Si falta un producto en sistema, usa “Agregar item faltante”, vuelve a esta pantalla y pulsa “Refrescar”.
+        </p>
+      </section>
+
+      <section id="items-container" class="items-grid"></section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
